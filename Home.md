@@ -16,4 +16,5 @@ Welcome to the Mint wiki!
 - [arrayRemoveItem(array, itemToRemove)](https://github.com/Sufflavus/Mint/wiki/Mint.utils.arrayRemoveItem)
 - [dictionaryForEach(dictionary, callback)](https://github.com/Sufflavus/Mint/wiki/Mint.utils.dictionaryForEach)
 - [clone(obj)](https://github.com/Sufflavus/Mint/wiki/Mint.utils.clone)
+
 #### [LICENSE](https://github.com/Sufflavus/Mint/blob/master/LICENSE)
