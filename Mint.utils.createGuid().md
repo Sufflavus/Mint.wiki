@@ -1,4 +1,3 @@
-### Mint.utils.createGuid()
 > The **createGuid()** method generates new random Guid.
 
 #### Syntax
