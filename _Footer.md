@@ -1,1 +1,1 @@
-**[Home](https://github.com/Sufflavus/Mint/wiki)**
+**[Home](https://github.com/Sufflavus/Mint/wiki)** | **[LICENSE](https://github.com/Sufflavus/Mint/blob/master/LICENSE)**
