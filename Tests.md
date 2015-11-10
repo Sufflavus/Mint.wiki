@@ -1,0 +1,1 @@
+This library is delivered with Jasmine tests. To run tests open [SpecRunner.html](https://github.com/Sufflavus/Mint/blob/master/tests/SpecRunner.html) in your favorite browser.
