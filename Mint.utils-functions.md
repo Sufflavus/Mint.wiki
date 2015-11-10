@@ -318,3 +318,4 @@ clone = Mint.utils.clone();     // { a: { b: 1 }, c: "lorem" }
 value = "Lorem";
 clone = Mint.utils.clone();     // "Lorem"
 ```
+
