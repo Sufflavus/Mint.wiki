@@ -1,7 +1,11 @@
 **[Home](https://github.com/Sufflavus/Mint/wiki)**
+
 **[Setup & Dependencies](https://github.com/Sufflavus/Mint/wiki/Setup-&-Dependencies)**
+
 **[Browsers support](https://github.com/Sufflavus/Mint/wiki/Browsers-support)**
+
 **[Tests](https://github.com/Sufflavus/Mint/wiki/Tests)**
+
 **[Mint.utils functions](https://github.com/Sufflavus/Mint/wiki/Mint.utils-functions)**
 - Mint.utils.createGuid()
 - Mint.utils.getRandomInt(min, max)
