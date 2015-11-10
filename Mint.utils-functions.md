@@ -1,4 +1,4 @@
-## List of functions
+### List of functions
 
 1. [Mint.utils.createGuid()](https://github.com/Sufflavus/Mint/wiki/Mint.utils.createGuid)
 1. [Mint.utils.getRandomInt(min, max)](https://github.com/Sufflavus/Mint/wiki/Mint.utils.getRandomInt)
