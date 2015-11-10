@@ -1,9 +1,9 @@
 Welcome to the Mint wiki!
 
-#### Setup & Dependencies
-#### Browser support
-#### Tests
-#### Mint.utils functions
+#### [Setup & Dependencies](https://github.com/Sufflavus/Mint/wiki/Setup-&-Dependencies)
+#### [Browsers support](https://github.com/Sufflavus/Mint/wiki/Browsers-support)
+#### [Tests](https://github.com/Sufflavus/Mint/wiki/Tests)
+#### [Mint.utils functions](https://github.com/Sufflavus/Mint/wiki/Mint.utils-functions)
 1. Mint.utils.createGuid()
 1. Mint.utils.getRandomInt(min, max)
 1. Mint.utils.isArray(value)
