@@ -14,8 +14,8 @@ var isArray = Mint.utils.isArray([]);
 #### Examples
 
 ```js
-Mint.utils.isArray([1,2,3]);      // true
-Mint.utils.isArray(new array());  // true
-Mint.utils.isArray("a");          // false
-Mint.utils.isArray(null);         // false
+Mint.utils.isArray([1, 2, 3]);      // true
+Mint.utils.isArray(new array());    // true
+Mint.utils.isArray("a");            // false
+Mint.utils.isArray(null);           // false
 ```
